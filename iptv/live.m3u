@@ -1,46 +1,26 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视频道",CCTV-1 综合
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-1 综合 备用
-http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-2 财经
 http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-2 财经 备用
-http://69.30.245.50/live/cctv2.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3 综艺
 http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-3 综艺 备用
-http://69.30.245.50/live/cctv3.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4 中文国际
 http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-4 中文国际 备用
-http://69.30.245.50/live/cctv4.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-5 体育
 http://74.91.26.218:82/live/cctv5hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-5 体育 备用
-http://69.30.245.50/live/cctv5.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-5+ 体育赛事
 http://74.91.26.218:82/live/cctv5phd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-6 电影
 http://74.91.26.218:82/live/cctv6hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-6 电影 备用
-http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7 国防军事
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-7 国防军事 备用
-http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8 电视剧
 http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-8 电视剧 备用
-http://69.30.245.50/live/cctv8.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-9 纪录
 http://74.91.26.218:82/live/cctv9hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-9 纪录 备用
-http://69.30.245.50/live/cctv9.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-10 科教
 http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 group-title="央视频道(备用)",CCTV-10 科教 备用
-http://69.30.245.50/live/cctv10.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-11 戏曲
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-12 社会与法
@@ -59,6 +39,64 @@ http://74.91.26.218:82/live/cctv17hd.m3u8
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8K 超高清
 http://198.204.240.250:82/live/cctv8k.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN
+http://74.91.26.218:82/live/cgtnhd.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN英语
+http://74.91.26.218:82/live/cgtnenhd.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN法语
+http://74.91.26.218:82/live/cgtnfrhd.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN西语
+http://74.91.26.218:82/live/cgtneshd.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN俄语
+http://74.91.26.218:82/live/cgtnruhd.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN阿语
+http://74.91.26.218:82/live/cgtnarhd.m3u8
+#EXTINF:-1 group-title="CGTN国际",CGTN纪录
+http://74.91.26.218:82/live/cgtndochd.m3u8
+#EXTINF:-1 group-title="央视付费频道",风云剧场
+http://74.91.26.218:82/live/fengyunjchd.m3u8
+#EXTINF:-1 group-title="央视付费频道",风云音乐
+http://74.91.26.218:82/live/fengyunmusichd.m3u8
+#EXTINF:-1 group-title="央视付费频道",第一剧场
+http://74.91.26.218:82/live/diyijchd.m3u8
+#EXTINF:-1 group-title="央视付费频道",怀旧剧场
+http://74.91.26.218:82/live/huaijiujchd.m3u8
+#EXTINF:-1 group-title="央视付费频道",世界地理
+http://74.91.26.218:82/live/shijiedlhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",兵器科技
+http://74.91.26.218:82/live/bingqikjhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",女性时尚
+http://74.91.26.218:82/live/nvxingsshd.m3u8
+#EXTINF:-1 group-title="央视付费频道",央视文化
+http://74.91.26.218:82/live/yangshiwenuahd.m3u8
+#EXTINF:-1 group-title="央视付费频道",老故事
+http://74.91.26.218:82/live/laogushihd.m3u8
+#EXTINF:-1 group-title="央视付费频道",发现之旅
+http://74.91.26.218:82/live/faxianzhilhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",中学生
+http://74.91.26.218:82/live/zhongxueshhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",早期教育
+http://74.91.26.218:82/live/zaoqijyhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",新动漫
+http://74.91.26.218:82/live/xindongmhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",读书
+http://74.91.26.218:82/live/dushuhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",电视指南
+http://74.91.26.218:82/live/dianshiznhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",CHC动作电影
+http://74.91.26.218:82/live/chcactionhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",CHC家庭影院
+http://74.91.26.218:82/live/chchomhd.m3u8
+#EXTINF:-1 group-title="央视付费频道",CHC高清电影
+http://74.91.26.218:82/live/chchdhd.m3u8
+#EXTINF:-1 group-title="教育频道",CETV-1
+http://74.91.26.218:82/live/cetv1hd.m3u8
+#EXTINF:-1 group-title="教育频道",CETV-2
+http://74.91.26.218:82/live/cetv2hd.m3u8
+#EXTINF:-1 group-title="教育频道",CETV-3
+http://74.91.26.218:82/live/cetv3hd.m3u8
+#EXTINF:-1 group-title="教育频道",CETV-4
+http://74.91.26.218:82/live/cetv4hd.m3u8
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://74.91.26.218:82/live/hunanhd.m3u8
 #EXTINF:-1 group-title="卫视频道",浙江卫视
@@ -105,7 +143,201 @@ http://74.91.26.218:82/live/guizhouhd.m3u8
 http://74.91.26.218:82/live/dongnanhd.m3u8
 #EXTINF:-1 group-title="卫视频道",旅游卫视
 http://74.91.26.218:82/live/travelhd.m3u8
-#EXTINF:-1 group-title="卫视频道",凤凰中文
+#EXTINF:-1 group-title="卫视频道",陕西卫视
+http://74.91.26.218:82/live/shaanxihd.m3u8
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://74.91.26.218:82/live/shanxihd.m3u8
+#EXTINF:-1 group-title="卫视频道",西藏卫视
+http://74.91.26.218:82/live/xizanghd.m3u8
+#EXTINF:-1 group-title="卫视频道",新疆卫视
+http://74.91.26.218:82/live/xinjianghd.m3u8
+#EXTINF:-1 group-title="卫视频道",内蒙古卫视
+http://74.91.26.218:82/live/neimengguhd.m3u8
+#EXTINF:-1 group-title="卫视频道",宁夏卫视
+http://74.91.26.218:82/live/ningxiahd.m3u8
+#EXTINF:-1 group-title="卫视频道",青海卫视
+http://74.91.26.218:82/live/qinghaihd.m3u8
+#EXTINF:-1 group-title="卫视频道",甘肃卫视
+http://74.91.26.218:82/live/gansuhd.m3u8
+#EXTINF:-1 group-title="卫视频道",广西卫视
+http://74.91.26.218:82/live/guangxihd.m3u8
+#EXTINF:-1 group-title="卫视频道",海南卫视
+http://74.91.26.218:82/live/hainanhd.m3u8
+#EXTINF:-1 group-title="卫视频道",厦门卫视
+http://74.91.26.218:82/live/xiamenhd.m3u8
+#EXTINF:-1 group-title="卫视频道",延边卫视
+http://74.91.26.218:82/live/yanbianhd.m3u8
+#EXTINF:-1 group-title="卫视频道",兵团卫视
+http://74.91.26.218:82/live/bingtuanhd.m3u8
+#EXTINF:-1 group-title="港澳台",凤凰中文
 http://74.91.26.218:82/live/fenghuangcnhd.m3u8
-#EXTINF:-1 group-title="卫视频道",凤凰资讯
+#EXTINF:-1 group-title="港澳台",凤凰资讯
 http://74.91.26.218:82/live/fenghuanghd.m3u8
+#EXTINF:-1 group-title="港澳台",星空卫视
+http://74.91.26.218:82/live/xingkonghd.m3u8
+#EXTINF:-1 group-title="港澳台",华娱卫视
+http://74.91.26.218:82/live/huayuhd.m3u8
+#EXTINF:-1 group-title="地方频道",上海纪实
+http://74.91.26.218:82/live/shanghaijshd.m3u8
+#EXTINF:-1 group-title="地方频道",上海新闻
+http://74.91.26.218:82/live/shanghaixwhd.m3u8
+#EXTINF:-1 group-title="地方频道",上海都市
+http://74.91.26.218:82/live/shanghaidshdhd.m3u8
+#EXTINF:-1 group-title="地方频道",北京文艺
+http://74.91.26.218:82/live/beijingwyhd.m3u8
+#EXTINF:-1 group-title="地方频道",北京影视
+http://74.91.26.218:82/live/beijingyshd.m3u8
+#EXTINF:-1 group-title="地方频道",北京体育
+http://74.91.26.218:82/live/beijingtyhd.m3u8
+#EXTINF:-1 group-title="地方频道",湖南经视
+http://74.91.26.218:82/live/hunanjshd.m3u8
+#EXTINF:-1 group-title="地方频道",湖南都市
+http://74.91.26.218:82/live/hunandshd.m3u8
+#EXTINF:-1 group-title="地方频道",浙江影视
+http://74.91.26.218:82/live/zhejiangyshd.m3u8
+#EXTINF:-1 group-title="地方频道",江苏城市
+http://74.91.26.218:82/live/jiangsucshd.m3u8
+#EXTINF:-1 group-title="地方频道",江苏影视
+http://74.91.26.218:82/live/jiangsuyshd.m3u8
+#EXTINF:-1 group-title="地方频道",广东新闻
+http://74.91.26.218:82/live/guangdongxwhd.m3u8
+#EXTINF:-1 group-title="地方频道",广东珠江
+http://74.91.26.218:82/live/guangdongzjhd.m3u8
+#EXTINF:-1 group-title="地方频道",广东体育
+http://74.91.26.218:82/live/guangdongtyhd.m3u8
+#EXTINF:-1 group-title="地方频道",南方综艺
+http://74.91.26.218:82/live/nanfangzyhd.m3u8
+#EXTINF:-1 group-title="地方频道",南方TVS2
+http://74.91.26.218:82/live/nanfangtvs2hd.m3u8
+#EXTINF:-1 group-title="地方频道",南方TVS3
+http://74.91.26.218:82/live/nanfangtvs3hd.m3u8
+#EXTINF:-1 group-title="地方频道",山东齐鲁
+http://74.91.26.218:82/live/shandongqlhd.m3u8
+#EXTINF:-1 group-title="地方频道",山东体育
+http://74.91.26.218:82/live/shandongtyhd.m3u8
+#EXTINF:-1 group-title="地方频道",四川经济
+http://74.91.26.218:82/live/sichuanjjhd.m3u8
+#EXTINF:-1 group-title="地方频道",重庆影视
+http://74.91.26.218:82/live/chongqingyshd.m3u8
+#EXTINF:-1 group-title="地方频道",深圳财经
+http://74.91.26.218:82/live/shenzhencjhd.m3u8
+#EXTINF:-1 group-title="地方频道",深圳体育
+http://74.91.26.218:82/live/shenzhentyhd.m3u8
+#EXTINF:-1 group-title="地方频道",武汉卫视
+http://74.91.26.218:82/live/wuhanhd.m3u8
+#EXTINF:-1 group-title="地方频道",长沙卫视
+http://74.91.26.218:82/live/changshahd.m3u8
+#EXTINF:-1 group-title="地方频道",广州卫视
+http://74.91.26.218:82/live/guangzhouhd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕4K-1
+http://74.91.26.218:82/live/migu4k1hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕4K-2
+http://74.91.26.218:82/live/migu4k2hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕4K-3
+http://74.91.26.218:82/live/migu4k3hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕4K-4
+http://74.91.26.218:82/live/migu4k4hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕4K-5
+http://74.91.26.218:82/live/migu4k5hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕体育1
+http://74.91.26.218:82/live/migu1hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕体育2
+http://74.91.26.218:82/live/migu2hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕体育3
+http://74.91.26.218:82/live/migu3hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕体育4
+http://74.91.26.218:82/live/migu4hd.m3u8
+#EXTINF:-1 group-title="体育频道",咪咕体育5
+http://74.91.26.218:82/live/migu5hd.m3u8
+#EXTINF:-1 group-title="体育频道",体育赛事1
+http://74.91.26.218:82/live/sport1hd.m3u8
+#EXTINF:-1 group-title="体育频道",体育赛事2
+http://74.91.26.218:82/live/sport2hd.m3u8
+#EXTINF:-1 group-title="体育频道",体育赛事3
+http://74.91.26.218:82/live/sport3hd.m3u8
+#EXTINF:-1 group-title="体育频道",足球
+http://74.91.26.218:82/live/footballhd.m3u8
+#EXTINF:-1 group-title="体育频道",魅力足球
+http://74.91.26.218:82/live/meilizuqiuhd.m3u8
+#EXTINF:-1 group-title="体育频道",高尔夫网球
+http://74.91.26.218:82/live/golftennishd.m3u8
+#EXTINF:-1 group-title="体育频道",劲爆体育
+http://74.91.26.218:82/live/jinbaotyhhhd.m3u8
+#EXTINF:-1 group-title="体育频道",极速汽车
+http://74.91.26.218:82/live/jisucarhd.m3u8
+#EXTINF:-1 group-title="体育频道",游戏竞技
+http://74.91.26.218:82/live/gamejihd.m3u8
+#EXTINF:-1 group-title="专业频道",芒果TV
+http://74.91.26.218:82/live/mangotvhd.m3u8
+#EXTINF:-1 group-title="专业频道",NEWTV
+http://74.91.26.218:82/live/newtvhd.m3u8
+#EXTINF:-1 group-title="专业频道",影视
+http://74.91.26.218:82/live/yingshihd.m3u8
+#EXTINF:-1 group-title="专业频道",全纪实
+http://74.91.26.218:82/live/quanjshd.m3u8
+#EXTINF:-1 group-title="专业频道",都市剧场
+http://74.91.26.218:82/live/dushijchd.m3u8
+#EXTINF:-1 group-title="专业频道",生活时尚
+http://74.91.26.218:82/live/shenghuosshd.m3u8
+#EXTINF:-1 group-title="专业频道",欢笑剧场
+http://74.91.26.218:82/live/huanxiaojchd.m3u8
+#EXTINF:-1 group-title="专业频道",金色频道
+http://74.91.26.218:82/live/jinsepdhd.m3u8
+#EXTINF:-1 group-title="专业频道",南方卫视
+http://74.91.26.218:82/live/nanfanghd.m3u8
+#EXTINF:-1 group-title="专业频道",东方财经
+http://74.91.26.218:82/live/dongfangcjhd.m3u8
+#EXTINF:-1 group-title="专业频道",动漫秀场
+http://74.91.26.218:82/live/dongmanxchd.m3u8
+#EXTINF:-1 group-title="专业频道",金鹰卡通
+http://74.91.26.218:82/live/jinyingkthd.m3u8
+#EXTINF:-1 group-title="专业频道",卡酷少儿
+http://74.91.26.218:82/live/kakuhd.m3u8
+#EXTINF:-1 group-title="专业频道",优漫卡通
+http://74.91.26.218:82/live/youmankthd.m3u8
+#EXTINF:-1 group-title="专业频道",嘉佳卡通
+http://74.91.26.218:82/live/jiajiakthd.m3u8
+#EXTINF:-1 group-title="专业频道",法治天地
+http://74.91.26.218:82/live/fazhitdhd.m3u8
+#EXTINF:-1 group-title="专业频道",快乐宠物
+http://74.91.26.218:82/live/kuailecwhd.m3u8
+#EXTINF:-1 group-title="专业频道",摄影频道
+http://74.91.26.218:82/live/sheyinghd.m3u8
+#EXTINF:-1 group-title="专业频道",财富天下
+http://74.91.26.218:82/live/caifutxhd.m3u8
+#EXTINF:-1 group-title="专业频道",环球奇观
+http://74.91.26.218:82/live/huanqiuqghd.m3u8
+#EXTINF:-1 group-title="专业频道",四海钓鱼
+http://74.91.26.218:82/live/sihuaidyhd.m3u8
+#EXTINF:-1 group-title="专业频道",茶频道
+http://74.91.26.218:82/live/chapdhd.m3u8
+#EXTINF:-1 group-title="专业频道",梨园频道
+http://74.91.26.218:82/live/liyuanpdhd.m3u8
+#EXTINF:-1 group-title="专业频道",文物宝库
+http://74.91.26.218:82/live/wenbwbkhd.m3u8
+#EXTINF:-1 group-title="专业频道",武术世界
+http://74.91.26.218:82/live/wushusjhd.m3u8
+#EXTINF:-1 group-title="专业频道",健康频道
+http://74.91.26.218:82/live/jiankangpdhd.m3u8
+#EXTINF:-1 group-title="专业频道",彩民在线
+http://74.91.26.218:82/live/caiminzxhd.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-1 综合 备用
+http://69.30.245.50/live/cctv1.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-2 财经 备用
+http://69.30.245.50/live/cctv2.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-3 综艺 备用
+http://69.30.245.50/live/cctv3.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-4 中文国际 备用
+http://69.30.245.50/live/cctv4.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-5 体育 备用
+http://69.30.245.50/live/cctv5.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-5+ 体育赛事 备用
+http://69.30.245.50/live/cctv5p.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-6 电影 备用
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-7 国防军事 备用
+http://69.30.245.50/live/cctv7.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-8 电视剧 备用
+http://69.30.245.50/live/cctv8.m3u8
+#EXTINF:-1 group-title="央视频道(备用)",CCTV-9 纪录 备用
+http://69.30.245.50/live/cctv9.m3u8
